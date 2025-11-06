@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Transit Swap",
+    "description": "Take public transit or bike for 3 commutes this week.",
+    "xp": 150
+  },
+  {
+    "id": 2,
+    "title": "Plant-Based Chef",
+    "description": "Cook two plant-powered dinners and share a photo in the community feed.",
+    "xp": 120
+  },
+  {
+    "id": 3,
+    "title": "Energy Detective",
+    "description": "Run a home energy audit and log one appliance you can unplug.",
+    "xp": 100
+  }
+]
